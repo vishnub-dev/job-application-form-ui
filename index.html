@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Application Form</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="container">
+    <form>
+
+      <!-- Full Name -->
+      <label for="name">Full Name</label>
+      <div class="input-group">
+        <span class="icon">👤</span>
+        <input type="text" id="name" name="name" required placeholder="Enter your full name" />
+      </div>
+
+      <!-- Email -->
+      <label for="email">Email Address</label>
+      <div class="input-group">
+        <span class="icon">✉️</span>
+        <input type="email" id="email" name="email" required placeholder="Enter your email" />
+      </div>
+
+      <!-- Position -->
+      <label for="position">Job Position</label>
+      <div class="input-group">
+        <span class="icon">💼</span>
+        <select id="position" name="position" required>
+          <option value="">-- Select Position --</option>
+          <option value="frontend">Frontend Developer</option>
+          <option value="backend">Backend Developer</option>
+          <option value="designer">UI/UX Designer</option>
+        </select>
+      </div>
+
+      <!-- Availability -->
+      <fieldset class="radio-group">
+        <legend>Availability</legend>
+
+        <label class="radio-option">
+          <input type="radio" name="availability" value="full-time" required />
+          <span>Full-Time</span>
+        </label>
+
+        <label class="radio-option">
+          <input type="radio" name="availability" value="part-time" />
+          <span>Part-Time</span>
+        </label>
+
+        <label class="radio-option">
+          <input type="radio" name="availability" value="internship" />
+          <span>Internship</span>
+        </label>
+      </fieldset>
+
+      <!-- Message -->
+      <label for="message">Why should we hire you?</label>
+      <div class="input-group textarea-group">
+        <span class="icon">📝</span>
+        <textarea id="message" name="message" rows="4" required placeholder="Write your message..."></textarea>
+      </div>
+
+      <button type="submit">Submit Application</button>
+
+    </form>
+  </div>
+
+</body>
+</html>
